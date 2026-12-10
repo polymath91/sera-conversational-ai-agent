@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 242" role="img" aria-labelledby="title desc">
+<title id="title">Sera AI</title><desc id="desc">Conversational voice and guarded desktop actions</desc>
+<defs><radialGradient id="glow"><stop stop-color="#a78bfa" stop-opacity=".28"/><stop offset="1" stop-color="#050611" stop-opacity="0"/></radialGradient><linearGradient id="trace"><stop stop-color="#a78bfa" stop-opacity=".65"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0v28" fill="none" stroke="#2b385f" opacity=".72"/></pattern>
+
+</defs>
+<rect x="1" y="1" width="1238" height="240" rx="16" fill="#080a18" stroke="#344164"/>
+<rect x="12" y="12" width="1216" height="218" rx="8" fill="url(#grid)" opacity=".63"/>
+<ellipse cx="1035" cy="121" rx="265" ry="115" fill="url(#glow)"/>
+<g fill="none" stroke="url(#trace)"><ellipse cx="1056" cy="127" rx="149" ry="60" transform="rotate(-23 1056 127)"/><ellipse cx="1056" cy="127" rx="141" ry="51" transform="rotate(25 1056 127)" opacity=".62"/><path d="M930 99 995 62 1064 112 1148 48 1181 139 1147 205 1048 169 965 189 930 99 1064 112 1181 139 1048 169 995 62M1064 112 1147 205"/></g>
+<g fill="#a78bfa"><circle cx="930" cy="99" r="12" opacity=".22"/><circle cx="930" cy="99" r="3.2"/></g>
+<g fill="#a78bfa"><circle cx="995" cy="62" r="12" opacity=".22"/><circle cx="995" cy="62" r="3.2"/></g>
+<g fill="#ec4899"><circle cx="1064" cy="112" r="12" opacity=".22"/><circle cx="1064" cy="112" r="3.2"/></g>
+<g fill="#a78bfa"><circle cx="1148" cy="48" r="12" opacity=".22"/><circle cx="1148" cy="48" r="3.2"/></g>
+<g fill="#a78bfa"><circle cx="1181" cy="139" r="12" opacity=".22"/><circle cx="1181" cy="139" r="3.2"/></g>
+<g fill="#a78bfa"><circle cx="1048" cy="169" r="12" opacity=".22"/><circle cx="1048" cy="169" r="3.2"/></g>
+<g fill="#a78bfa"><circle cx="965" cy="189" r="12" opacity=".22"/><circle cx="965" cy="189" r="3.2"/></g>
+<g fill="#a78bfa"><circle cx="1147" cy="205" r="12" opacity=".22"/><circle cx="1147" cy="205" r="3.2"/></g>
+<g font-family="system-ui, sans-serif"><text x="54" y="65" fill="#a78bfa" font-size="15" font-weight="700" letter-spacing="4">ENGINEERING PROJECT</text><text x="50" y="131" fill="#f8fafc" font-size="60" font-weight="700">Sera AI</text><text x="54" y="177" fill="#b8c8e2" font-size="23">Conversational voice and guarded desktop actions</text></g>
+</svg>
