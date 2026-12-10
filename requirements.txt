@@ -1,0 +1,38 @@
+# Cera - local AI laptop companion (Windows 11)
+# All inference is local / offline after the one-time model download.
+
+openwakeword>=0.6.0
+faster-whisper>=1.0.3
+pyttsx3>=2.90
+sounddevice>=0.4.6
+# Kokoro-82M CPU TTS (Phase 2A). Use the plain CPU onnxruntime package only -
+# never install onnxruntime-gpu/directml/openvino wheels.
+kokoro-onnx>=0.6.1
+onnxruntime>=1.17
+numpy>=1.26,<3
+scipy>=1.11
+mss>=9.0.1
+pyautogui>=0.9.54
+psutil>=5.9
+requests>=2.31
+rich>=13.7
+
+# Windows SAPI5 backend for pyttsx3
+pywin32>=306; sys_platform == "win32"
+
+# Tier 1 direct OS control (Task 4A) - local only, no API keys
+yt-dlp>=2024.1.1
+pycaw>=20240210
+comtypes>=1.4.8
+screen-brightness-control>=0.27.2
+
+# Tier 2 Playwright CDP connector. Do NOT run `playwright install`: Cera
+# attaches to the user's live Opera/Chrome on localhost:9222 instead.
+playwright>=1.40; sys_platform == "win32"
+
+# Tier 3 UI Automation (Task 4B) - reads/activates real Windows controls
+uiautomation>=2.0.29
+
+# Tier 4 CPU RapidOCR screen-text clicking (Task 4B). rapidocr uses the CPU
+# onnxruntime above (0 MB GPU VRAM); it never needs onnxruntime-gpu.
+rapidocr>=3.10
